@@ -1,5 +1,8 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { AlertTriangle, TrendingDown, BookX, DollarSign } from "lucide-react";
+import sdg1 from "@/assets/SDG-1.svg";
+import sdg4 from "@/assets/SDG-4.svg";
+import sdg8 from "@/assets/SDG-8.svg";
 
 const ProblemSection = () => {
   const problems = [
@@ -83,17 +86,17 @@ const ProblemSection = () => {
             <div className="flex flex-col lg:flex-row items-center gap-8">
               <div className="flex gap-4">
                 <img
-                  src="https://brasil.un.org/profiles/undg_country/themes/developer/developer_un_starter/images/SDG/pt-br/SDG-1.svg"
+                  src={sdg1}
                   alt="ODS 1 - Erradicação da Pobreza"
                   className="w-20 h-20 rounded-xl shadow-md"
                 />
                 <img
-                  src="https://brasil.un.org/profiles/undg_country/themes/developer/developer_un_starter/images/SDG/pt-br/SDG-4.svg"
+                  src={sdg4}
                   alt="ODS 4 - Educação de Qualidade"
                   className="w-20 h-20 rounded-xl shadow-md"
                 />
                 <img
-                  src="https://brasil.un.org/profiles/undg_country/themes/developer/developer_un_starter/images/SDG/pt-br/SDG-8.svg"
+                  src={sdg8}
                   alt="ODS 8 - Trabalho Decente e Crescimento Econômico"
                   className="w-20 h-20 rounded-xl shadow-md"
                 />
