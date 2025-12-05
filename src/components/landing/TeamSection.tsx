@@ -24,13 +24,6 @@ const TeamSection = () => {
       avatar: "L",
       color: "bg-gold-light",
     },
-    {
-      name: "Gustavo",
-      role: "Desenvolvedor Frontend",
-      description: "Implementação do frontend e componentes interativos.",
-      avatar: "G",
-      color: "bg-emerald-light",
-    },
   ];
 
   return (
